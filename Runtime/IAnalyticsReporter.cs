@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public interface IAnalyticsReporter
     {

@@ -1,16 +1,16 @@
 using UnityEngine;
 
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public static class AnalyticsLog
     {
-        private const string Prefix = "[JTL SDK Analytics] ";
+        private const string Prefix = "[Elora SDK Analytics] ";
 
         private static bool _counterReported;
 
         public static void Write(string message)
         {
-            if (JTLSDK.LogLevel == LogLevel.All)
+            if (EloraSDK.LogLevel == LogLevel.All)
             {
                 Debug.Log(Prefix + message);
             }
@@ -18,7 +18,7 @@ namespace JTLStudio.SDK.Analytics
 
         public static void Missing(string name)
         {
-            if (_counterReported || JTLSDK.LogLevel == LogLevel.None)
+            if (_counterReported || EloraSDK.LogLevel == LogLevel.None)
             {
                 return;
             }

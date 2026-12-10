@@ -1,4 +1,4 @@
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public interface IAnalyticsEvent
     {

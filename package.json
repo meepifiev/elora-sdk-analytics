@@ -1,23 +1,23 @@
 {
-  "name": "com.jtlstudio.sdk.analytics",
-  "displayName": "JTL SDK Analytics",
-  "version": "1.0.1",
+  "name": "com.elora.sdk.analytics",
+  "displayName": "Elora SDK Analytics",
+  "version": "0.0.1",
   "unity": "2021.3",
-  "description": "Goals for JTL SDK: events as objects, delivery to the Yandex Metrica counter of the active configuration.",
+  "description": "Goals for Elora SDK: events as objects, delivery to the Yandex Metrica counter of the active configuration.",
   "author": {
-    "name": "JTL Studio",
-    "url": "https://github.com/meepifiev/com.jtlstudio.sdk.analytics"
+    "name": "Elora Entertainment",
+    "url": "https://github.com/meepifiev/elora-sdk-analytics"
   },
-  "documentationUrl": "https://meepifiev.github.io/com.jtlstudio.sdk/",
-  "changelogUrl": "https://github.com/meepifiev/com.jtlstudio.sdk.analytics/blob/main/CHANGELOG.md",
+  "documentationUrl": "https://meepifiev.github.io/elora-sdk/",
+  "changelogUrl": "https://github.com/meepifiev/elora-sdk-analytics/blob/main/CHANGELOG.md",
   "license": "MIT",
-  "licensesUrl": "https://github.com/meepifiev/com.jtlstudio.sdk.analytics/blob/main/LICENSE.md",
+  "licensesUrl": "https://github.com/meepifiev/elora-sdk-analytics/blob/main/LICENSE.md",
   "keywords": [
     "analytics",
     "yandex-metrica",
     "webgl",
     "yandex-games",
-    "jtlsdk"
+    "elorasdk"
   ],
   "dependencies": {}
 }

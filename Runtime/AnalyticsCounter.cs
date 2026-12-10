@@ -1,12 +1,12 @@
 using UnityEngine;
 
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public static class AnalyticsCounter
     {
         public static string Read()
         {
-            JTLSDKSettings settings = Resources.Load<JTLSDKSettings>(JTLSDKSettings.ResourcePath);
+            EloraSDKSettings settings = Resources.Load<EloraSDKSettings>(EloraSDKSettings.ResourcePath);
             SdkConfiguration configuration = settings == null ? null : settings.ActiveConfiguration;
             return configuration == null ? "" : configuration.YandexMetricaCounter;
         }

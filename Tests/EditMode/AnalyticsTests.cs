@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using NUnit.Framework;
 
-namespace JTLStudio.SDK.Analytics.Tests
+namespace Elora.SDK.Analytics.Tests
 {
     public class AnalyticsTests
     {

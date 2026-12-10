@@ -1,12 +1,12 @@
 mergeInto(LibraryManager.library, {
-    JTLSDKMetricaInitialize: function (counter) {
+    EloraSDKMetricaInitialize: function (counter) {
         var id = parseInt(UTF8ToString(counter));
 
         if (!id) {
             return;
         }
 
-        window.jtlsdkMetricaCounter = id;
+        window.elorasdkMetricaCounter = id;
 
         (function (m, e, t, r, i, k, a) {
             m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
@@ -26,10 +26,10 @@ mergeInto(LibraryManager.library, {
         document.body.appendChild(noscript);
     },
 
-    JTLSDKMetricaReachGoal: function (name, dataJson) {
+    EloraSDKMetricaReachGoal: function (name, dataJson) {
         try {
-            if (typeof ym !== "function" || !window.jtlsdkMetricaCounter) {
-                console.warn("[JTL SDK Analytics] Yandex Metrica is not ready yet.");
+            if (typeof ym !== "function" || !window.elorasdkMetricaCounter) {
+                console.warn("[Elora SDK Analytics] Yandex Metrica is not ready yet.");
                 return;
             }
 
@@ -38,12 +38,12 @@ mergeInto(LibraryManager.library, {
             var data = json ? JSON.parse(json) : null;
 
             if (data && Object.keys(data).length > 0) {
-                ym(window.jtlsdkMetricaCounter, "reachGoal", goal, data);
+                ym(window.elorasdkMetricaCounter, "reachGoal", goal, data);
             } else {
-                ym(window.jtlsdkMetricaCounter, "reachGoal", goal);
+                ym(window.elorasdkMetricaCounter, "reachGoal", goal);
             }
         } catch (error) {
-            console.error("[JTL SDK Analytics] goal failed:", error);
+            console.error("[Elora SDK Analytics] goal failed:", error);
         }
     }
 });

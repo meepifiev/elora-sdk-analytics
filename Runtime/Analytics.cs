@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public static class Analytics
     {

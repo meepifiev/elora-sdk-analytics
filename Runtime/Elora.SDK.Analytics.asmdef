@@ -1,8 +1,8 @@
 {
-    "name": "JTLStudio.SDK.Analytics",
-    "rootNamespace": "JTLStudio.SDK.Analytics",
+    "name": "Elora.SDK.Analytics",
+    "rootNamespace": "Elora.SDK.Analytics",
     "references": [
-        "JTLStudio.SDK"
+        "Elora.SDK"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

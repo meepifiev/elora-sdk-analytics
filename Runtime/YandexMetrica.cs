@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using UnityEngine;
 
-namespace JTLStudio.SDK.Analytics
+namespace Elora.SDK.Analytics
 {
     public static class YandexMetrica
     {
@@ -10,10 +10,10 @@ namespace JTLStudio.SDK.Analytics
 
 #if UNITY_WEBGL && !UNITY_EDITOR
         [DllImport("__Internal")]
-        private static extern void JTLSDKMetricaInitialize(string counter);
+        private static extern void EloraSDKMetricaInitialize(string counter);
 
         [DllImport("__Internal")]
-        private static extern void JTLSDKMetricaReachGoal(string name, string dataJson);
+        private static extern void EloraSDKMetricaReachGoal(string name, string dataJson);
 #endif
 
         public static string Counter => _counter;
@@ -36,7 +36,7 @@ namespace JTLStudio.SDK.Analytics
             }
 
 #if UNITY_WEBGL && !UNITY_EDITOR
-            JTLSDKMetricaInitialize(_counter);
+            EloraSDKMetricaInitialize(_counter);
 #else
             AnalyticsLog.Write("counter " + _counter + " is ready, goals are written to the console outside a web build.");
 #endif
@@ -58,7 +58,7 @@ namespace JTLStudio.SDK.Analytics
             string json = AnalyticsJson.Write(data);
 
 #if UNITY_WEBGL && !UNITY_EDITOR
-            JTLSDKMetricaReachGoal(name, json);
+            EloraSDKMetricaReachGoal(name, json);
 #else
             AnalyticsLog.Write("goal " + name + " " + json);
 #endif
